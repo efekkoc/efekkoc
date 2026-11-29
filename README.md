@@ -1,18 +1,63 @@
 # Hi, I'm Efekan 👋
 
 <p align="left">
+  <a href="https://www.kapsulcam.com.tr"><img src="https://img.shields.io/badge/Flagship%20Live%20App-Kaps%C3%BCl%2035mm-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" alt="Kapsül Live App" /></a>
   <a href="https://github.com/aquaforge-mc"><img src="https://img.shields.io/badge/Organization-AquaForge%20Ecosystem-00c853?style=for-the-badge&logo=github&logoColor=white" alt="AquaForge Ecosystem" /></a>
   <a href="https://github.com/efekkoc"><img src="https://img.shields.io/badge/Founder%20%26%20Lead%20Architect-%40efekkoc-38bdf8?style=for-the-badge" alt="Founder & Architect" /></a>
-  <a href="https://github.com/aquaforge-mc"><img src="https://img.shields.io/badge/PaperMC-1.20.x%20--%201.21.11-E53935?style=for-the-badge&logo=curseforge&logoColor=white" alt="PaperMC 1.20.x - 1.21.11" /></a>
   <a href="https://github.com/efekkoc/aquaforge"><img src="https://img.shields.io/badge/Flagship%20Suite-26%20Plugins%20%2B%20Studio-blueviolet?style=for-the-badge" alt="26 Flagship Plugins + Studio" /></a>
 </p>
 
-I'm a **Senior Software Engineering student**, **Systems & Full-Stack Developer**, and the **Founder & Lead Architect of [AquaForge Ecosystem](https://github.com/aquaforge-mc)**. I specialize in high-concurrency game system engineering (**Java 21 / PaperMC**), modern full-stack web tooling (**React 18, TypeScript & WebSockets**), mobile software architecture (**Flutter & Dart**), and autonomous GenAI pipelines (**Python & Google Flow/Veo**).
+I'm a **Senior Software Engineering student**, **Systems & Full-Stack Developer**, **Creator of [Kapsül](https://www.kapsulcam.com.tr)**, and the **Founder & Lead Architect of [AquaForge Ecosystem](https://github.com/aquaforge-mc)**. I specialize in modern full-stack web products (**Next.js 15, React 19, TypeScript & Supabase**), high-concurrency game system engineering (**Java 21 / PaperMC**), mobile software architecture (**Flutter & Dart**), and autonomous GenAI pipelines (**Python & Google Flow/Veo**).
+
+---
+
+### 🎞️ Flagship Project — [Kapsül](https://github.com/efekkoc/kapsul)
+
+> **"Anı çek, filmi kilitle, zamanı gelince yıka."**  
+> An event-based, mobile-first **35mm disposable camera & time-locked shared photo capsule** — zero app install, zero sign-up. Guests join via link or QR code, shoot live with 5 real analog film stocks (`Kodak Gold 200`, `Portra 400`, `Ilford HP5`, `CineStill 800T`, `Light Leak`) or 8-second Super 8 video, and unbox the developed Polaroid roll together at reveal time with 2K Story Maker & Reels export.
+>
+> 🌐 **Live Production:** [www.kapsulcam.com.tr](https://www.kapsulcam.com.tr) · 📦 **Repository:** [efekkoc/kapsul](https://github.com/efekkoc/kapsul) · 🛠 **Stack:** `Next.js 15` `TypeScript` `Tailwind CSS v4` `Supabase` `PWA`
+
+<div align="center">
+  <table border="0" style="border: none;">
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/desktop-home.jpg" width="100%" style="border-radius: 12px;" alt="Kapsül Desktop Home" />
+        <br /><sub><b>Capsule Creation (Desktop)</b></sub>
+      </td>
+      <td align="center" width="50%">
+        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/desktop-share.jpg" width="100%" style="border-radius: 12px;" alt="Kapsül Desktop Share & QR" />
+        <br /><sub><b>Instant Share & Party QR (Desktop)</b></sub>
+      </td>
+    </tr>
+  </table>
+  <table border="0" style="border: none;">
+    <tr>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-home.jpg" width="100%" style="border-radius: 10px;" alt="Kapsül Mobile Home" />
+        <br /><sub><b>Create (Mobile)</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-share.jpg" width="100%" style="border-radius: 10px;" alt="Kapsül Mobile Share" />
+        <br /><sub><b>QR Invite (Mobile)</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-camera.png" width="100%" style="border-radius: 10px;" alt="Kapsül 35mm Camera" />
+        <br /><sub><b>35mm Viewfinder</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-gallery.jpg" width="100%" style="border-radius: 10px;" alt="Kapsül Developed Roll" />
+        <br /><sub><b>Developed Roll</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
 ### 🔭 Current Focus & Highlights
 
+- 🎞️ **Creator of [Kapsül](https://github.com/efekkoc/kapsul) ([kapsulcam.com.tr](https://www.kapsulcam.com.tr)):** Engineered a production, zero-friction 35mm disposable camera & time-locked social photo capsule using **Next.js 15, TypeScript, Tailwind v4, Supabase (PostgreSQL + Private Storage)**, client-side Canvas film emulation, Web Audio shutter synthesis, and 2K Story/Reels exports.
 - ⚡ **Founder & Lead Architect at [AquaForge](https://github.com/aquaforge-mc):** Engineering an enterprise Minecraft server studio and an end-to-end suite of **26 standalone, zero-dependency flagship plugins** designed for Paper **1.20.x – 1.21.11** (optimized for 1.21.1, 1.21.4, and 1.21.11 *Mounts of Mayhem*).
 - 🧠 **AI Vision & Academic Tooling:** Architected [**NoteForge AI**](https://github.com/efekkoc/NoteForge) — next-gen autonomous lecture note digitizer, LaTeX OCR & course knowledge vault with Google Gemini 3.8 Flash & trilingual support ([Live App](https://noteforge-tawny-two.vercel.app)).
 - 🗺️ **High-Performance Game Graphics & Telemetry:** Built [**AquaMap**](https://github.com/efekkoc/AquaMap) (60 FPS real-time canvas minimap & HUD radar) and [**AquaWatchdog**](https://github.com/efekkoc/AquaWatchdog) (real-time sliding CPS & raycast anti-cheat telemetry).
@@ -139,6 +184,8 @@ I'm a **Senior Software Engineering student**, **Systems & Full-Stack Developer*
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
 **Tools & Infrastructure:**  
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -160,6 +207,7 @@ I'm a **Senior Software Engineering student**, **Systems & Full-Stack Developer*
 
 ### 📫 Get in touch
 
+- 🎞️ **Flagship Product:** [Kapsül — kapsulcam.com.tr](https://www.kapsulcam.com.tr)
 - 🏢 **Organization:** [AquaForge Ecosystem](https://github.com/aquaforge-mc)
 - 💼 **LinkedIn:** [Turgut Efekan Koç](https://www.linkedin.com/in/turgut-efekan-ko%C3%A7-3305362b3/)
 - ✉️ **Email:** efekkoc@gmail.com
