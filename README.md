@@ -14,7 +14,7 @@ I'm a **Senior Software Engineering student**, **Systems & Full-Stack Developer*
 ### 🎞️ Flagship Project — [Kapsül](https://github.com/efekkoc/kapsul)
 
 > **"Anı çek, filmi kilitle, zamanı gelince yıka."**  
-> An event-based, mobile-first **35mm disposable camera & time-locked shared photo capsule** — zero app install, zero sign-up. Guests join via link or QR code, shoot live with 5 real analog film stocks (`Kodak Gold 200`, `Portra 400`, `Ilford HP5`, `CineStill 800T`, `Light Leak`) or 8-second Super 8 video, and unbox the developed Polaroid roll together at reveal time with 2K Story Maker & Reels export.
+> An event-based, mobile-first **35mm disposable camera & time-locked shared photo capsule** — zero app install, zero sign-up. Guests join via link, dynamic WhatsApp card, or printable A5 QR table poster, shoot live at 60fps with 5 optical analog film stocks, **35mm Double Exposure**, **EV brightness slider**, **3s/10s Self-Timer**, **Super 8 video**, and **Offline IndexedDB queue**, then unbox the developed Polaroid roll together with **8s Voice Memory Notes**, **Fullscreen TV Slideshow**, **35mm Contact Sheet**, **2K Story Maker**, and **Reels export**.
 >
 > 🌐 **Live Production:** [www.kapsulcam.com.tr](https://www.kapsulcam.com.tr) · 📦 **Repository:** [efekkoc/kapsul](https://github.com/efekkoc/kapsul) · 🛠 **Stack:** `Next.js 15` `TypeScript` `Tailwind CSS v4` `Supabase` `PWA`
 
