@@ -39,24 +39,13 @@ Full-stack developer and senior software engineering student in Istanbul.
   </tr>
 </table>
 
-## 🌐 Web
+## 🎤 [Feride Ataşehir](https://github.com/efekkoc/feride-atasehir)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efekkoc/feride-atasehir"><img src="assets/feride.jpg" width="100%" alt="Feride Ataşehir" /></a>
-      <br /><b><a href="https://github.com/efekkoc/feride-atasehir">Feride Ataşehir</a></b> · <a href="https://feride-atasehir.nice-try-dude.workers.dev">Live</a><br />
-      A 3D stage for a live music meyhane, with booking through WhatsApp.<br />
-      <code>Three.js</code> <code>Cloudflare</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efekkoc/personel-degisim-panosu"><img src="assets/pano.jpg" width="100%" alt="Crew Change Board" /></a>
-      <br /><b><a href="https://github.com/efekkoc/personel-degisim-panosu">Crew Change Board</a></b><br />
-      Who leaves, who joins and which posts are open across a tanker fleet.<br />
-      <code>Cloudflare Workers</code> <code>SQLite</code>
-    </td>
-  </tr>
-</table>
+A 3D stage for a live music meyhane in Istanbul, with the weekly programme and booking through WhatsApp.
+
+<a href="https://feride-atasehir.nice-try-dude.workers.dev"><img src="assets/feride.jpg" width="100%" alt="Feride Ataşehir home page with a 3D stage" /></a>
+
+[Open the site](https://feride-atasehir.nice-try-dude.workers.dev) · `Three.js` `Cloudflare`
 
 ## 📸 [Kapsül](https://github.com/efekkoc/kapsul)
 
