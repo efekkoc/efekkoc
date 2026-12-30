@@ -1,77 +1,76 @@
 <div align="center">
 
-# Hi, I'm Efekan 👋
+<img src="assets/banner.jpg" width="100%" alt="Efekan Koç. I build web products and games you can open in a tab." />
 
-**Full-Stack Developer & Creator of [Kapsül](https://www.kapsulcam.com.tr)**  
-*Senior Software Engineering student building zero-friction consumer web products with Next.js, TypeScript, Supabase & Cloudflare R2.*
-
-<p align="center">
-  <a href="https://www.kapsulcam.com.tr"><img src="https://img.shields.io/badge/LIVE%20APP-kapsulcam.com.tr-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" alt="Kapsül Live App" /></a>
-  <a href="https://github.com/efekkoc/kapsul"><img src="https://img.shields.io/badge/REPO-efekkoc%2Fkapsul-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Kapsül Repo" /></a>
-  <a href="https://instagram.com/kapsulcam"><img src="https://img.shields.io/badge/Instagram-@kapsulcam-18181B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://x.com/kapsulcam"><img src="https://img.shields.io/badge/X-@kapsulcam-18181B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<p>
+  <a href="https://grencamera.com"><img src="https://img.shields.io/badge/Gren-grencamera.com-F2C94C?style=for-the-badge&labelColor=18181B" alt="Gren" /></a>
+  <a href="https://www.kapsulcam.com.tr"><img src="https://img.shields.io/badge/Kaps%C3%BCl-kapsulcam.com.tr-FFFFFF?style=for-the-badge&labelColor=18181B" alt="Kapsül" /></a>
 </p>
 
-<a href="https://www.kapsulcam.com.tr">
-  <img src="assets/kapsul-banner.png" width="100%" alt="Kapsül — 35mm Disposable Digital Camera" />
-</a>
+Full-stack developer and senior software engineering student in Istanbul.
 
 </div>
 
----
+## 🎞️ [Gren](https://github.com/efekkoc/gren)
 
-## 🎞️ Flagship Product — [Kapsül](https://github.com/efekkoc/kapsul)
+**Shoot tonight. See it tomorrow.** One disposable film camera for the whole party. Friends scan a code and shoot in the browser, and the roll opens for everyone at the hour you pick. Photos are end-to-end encrypted.
 
-> **"Anı çek, filmi kilitle, zamanı gelince yıka."**  
-> An event-based, mobile-first **35mm disposable digital camera & time-locked shared photo capsule** — zero app install, zero sign-up. Guests scan a QR code or open a link, shoot live at 60fps with analog-inspired film stocks, and unlock the entire Polaroid roll together at reveal time.
+<a href="https://grencamera.com"><img src="assets/gren.jpg" width="100%" alt="Gren home page with a 3D film camera" /></a>
+<a href="https://grencamera.com/example"><img src="assets/gren-phones.jpg" width="100%" alt="Gren on a phone: home, the roll opening, the night and the timeline" /></a>
 
-🌐 **Live:** [www.kapsulcam.com.tr](https://www.kapsulcam.com.tr) · 🧪 **Live Demo:** [kapsulcam.com.tr/demo](https://www.kapsulcam.com.tr/demo) · 🛠 **Stack:** `Next.js 15` `React 19` `TypeScript` `Tailwind CSS v4` `Supabase` `Cloudflare R2` `Resend` `PWA`
+[Open the site](https://grencamera.com) · [Try the sample roll](https://grencamera.com/example) · `Next.js 16` `React 19` `TypeScript` `Three.js` `Supabase`
 
-### ✨ Product Showcase
+## 🎮 Games
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/desktop-home.jpg" width="100%" alt="Kapsül Desktop Home" />
-        <br /><sub><b>1. Instant Capsule Creation & Privacy Controls</b></sub>
-      </td>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/desktop-share.jpg" width="100%" alt="Kapsül Desktop Share & QR" />
-        <br /><sub><b>2. Party Link, QR Code & Printable A5 Table Card</b></sub>
-      </td>
-    </tr>
-  </table>
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-home.jpg" width="100%" alt="Kapsül Mobile Home" />
-        <br /><sub><b>Create (Mobile)</b></sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-share.jpg" width="100%" alt="Kapsül Mobile Share" />
-        <br /><sub><b>QR Invite</b></sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-camera.png" width="100%" alt="Kapsül 35mm Camera" />
-        <br /><sub><b>35mm Viewfinder</b></sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/efekkoc/kapsul/main/docs/screenshots/mobile-gallery.jpg" width="100%" alt="Kapsül Developed Roll" />
-        <br /><sub><b>Darkroom Reveal</b></sub>
-      </td>
-    </tr>
-  </table>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/efekkoc/sektor-12"><img src="assets/sektor-12.jpg" width="100%" alt="Sektör-12" /></a>
+      <br /><b><a href="https://github.com/efekkoc/sektor-12">Sektör-12</a></b><br />
+      Five days, one gate, and not everyone outside is human. Runs on a 3D engine written from scratch.<br />
+      <code>WebGL 2</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/efekkoc/kara-tren"><img src="assets/kara-tren.jpg" width="100%" alt="Kara Tren" /></a>
+      <br /><b><a href="https://github.com/efekkoc/kara-tren">Kara Tren</a></b><br />
+      Fight on the roof, inside and under a moving train. Five chapters, seven weapons, one boss.<br />
+      <code>Three.js</code> <code>Canvas</code>
+    </td>
+  </tr>
+</table>
 
-### ⚙️ What Makes Kapsül Tick
-- **60fps Live 35mm Camera:** Browser-only `getUserMedia` viewfinder with 7 capture modes (`Kodak Gold`, `Portra 400`, `Ilford B&W`, `CineStill 800T`, `Warm Leak`, `Natural`, `Super 8 Video`), **35mm Double Exposure**, EV exposure slider, self-timer & offline IndexedDB queue.
-- **Time-Locked Unboxing & Exports:** Film stays sealed until `reveal_at`, then opens with a full-screen darkroom envelope reveal, **8s Voice Memory Notes**, **Live Party TV Board (`/tv`)**, **4-frame Photo Booth**, **2K Story Maker**, **Reels**, **35mm Contact Sheet**, and **full ZIP download**.
-- **Production Security & Lifecycle:** IP-based API rate limiting, HMAC-SHA256 signed `HttpOnly` PIN & `/admin` session cookies, `noindex` capsule privacy, **Resend** reveal-time & instant early-reveal emails, and **60-day automatic storage cleanup**.
+## 🌐 Web
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/efekkoc/feride-atasehir"><img src="assets/feride.jpg" width="100%" alt="Feride Ataşehir" /></a>
+      <br /><b><a href="https://github.com/efekkoc/feride-atasehir">Feride Ataşehir</a></b> · <a href="https://feride-atasehir.nice-try-dude.workers.dev">Live</a><br />
+      A 3D stage for a live music meyhane, with booking through WhatsApp.<br />
+      <code>Three.js</code> <code>Cloudflare</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/efekkoc/personel-degisim-panosu"><img src="assets/pano.jpg" width="100%" alt="Crew Change Board" /></a>
+      <br /><b><a href="https://github.com/efekkoc/personel-degisim-panosu">Crew Change Board</a></b><br />
+      Who leaves, who joins and which posts are open across a tanker fleet.<br />
+      <code>Cloudflare Workers</code> <code>SQLite</code>
+    </td>
+  </tr>
+</table>
 
-## 🧩 Other Projects
-- 🧠 **[NoteForge AI](https://github.com/efekkoc/NoteForge)** — Lecture note digitizer & LaTeX OCR powered by Gemini (`Next.js` · [Live](https://noteforge-tawny-two.vercel.app))
-- 📱 **[NutriForest](https://github.com/efekkoc/nutriforest)** & **[Sağlık Saatim](https://github.com/efekkoc/ilac-hatirlatici)** — Offline-first mobile apps (`Flutter` & `Dart`)
-- ⚡ **[AquaForge](https://github.com/efekkoc/aquaforge)** — Minecraft server studio & PaperMC plugin suite (`Java 21` · `TypeScript`)
+## 📸 [Kapsül](https://github.com/efekkoc/kapsul)
+
+**"Anı çek, filmi kilitle, zamanı gelince yıka."** The 35mm party camera that came before Gren: live film looks, a time-locked roll, a party TV board and a photo booth.
+
+<a href="https://www.kapsulcam.com.tr"><img src="assets/kapsul-banner.png" width="100%" alt="Kapsül, a 35mm disposable digital camera" /></a>
+
+[Open the site](https://www.kapsulcam.com.tr) · [Live demo](https://www.kapsulcam.com.tr/demo) · `Next.js 15` `Supabase` `Cloudflare R2`
+
+## 🧩 More
+
+| Project | What it does | Built with |
+|---|---|---|
+| [NoteForge AI](https://github.com/efekkoc/NoteForge) · [Live](https://noteforge-tawny-two.vercel.app) | Turns lecture notes into clean text and LaTeX | Next.js, Gemini |
+| [NutriForest](https://github.com/efekkoc/nutriforest) | Calorie and water tracker with an island that grows | Flutter |
+| [Sağlık Saatim](https://github.com/efekkoc/ilac-hatirlatici) | Medicine reminder | Flutter |
+| [AquaForge](https://github.com/efekkoc/aquaforge) | Minecraft server studio and plugin suite | Java 21, TypeScript |
